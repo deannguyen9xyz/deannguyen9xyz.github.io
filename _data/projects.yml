@@ -108,3 +108,8 @@
       image: "offline-lab-assistant.jpg"
       alt: "Lina, an illustrated analytical chemist in a lab coat holding a pipette"
       description: "An offline AI lab assistant: Lina, a local language model in LM Studio, calls a tested Python tool through MCP to check calibration linearity and calculate LOD/LOQ, so research data never leave the computer."
+    - name: "Life Detection Casebook"
+      url: "https://deannguyen9xyz.github.io/life-detection-casebook/"
+      image: "life-detection-casebook.png"
+      alt: "Six sketches of measurements used in the search for life beyond Earth"
+      description: "A website of eight worked cases on how far a chemical or physical measurement can support a claim about life beyond Earth, with pages on the concepts and techniques behind them, written in plain English for readers with science training."
